@@ -1,0 +1,16 @@
+# 1Panel Hub 同步工具依赖
+# Python >= 3.8
+
+# 无外部依赖，仅使用 Python 标准库
+# - sqlite3: 数据库操作
+# - json: 配置文件解析
+# - argparse: 命令行参数解析
+# - logging: 日志记录
+# - pathlib: 路径处理
+# - dataclasses: 数据类
+# - subprocess: Git 命令调用
+
+# 可选依赖（用于开发）
+# pytest>=7.0.0
+# black>=23.0.0
+# mypy>=1.0.0

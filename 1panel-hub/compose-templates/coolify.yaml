@@ -1,0 +1,4 @@
+## https://coolify.io/docs/get-started/installation#installation-methods
+
+## curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash
+## docker compose --env-file /data/coolify/source/.env -f /data/coolify/source/docker-compose.yml -f /data/coolify/source/docker-compose.prod.yml up -d --pull always --remove-orphans --force-recreate

@@ -1,0 +1,22 @@
+{
+    "git_repo_url": "https://github.com/jurnlee/1panel-hub.git",
+    "git_branch": "main",
+    "db_base_path": "/paneldata/1panel/db",
+    "repo_path": "/paneldata/1panel-scripts/1panel-hub",
+    "sync_configs": [
+        {
+            "source_dir": "compose-templates",
+            "db_file": "agent.db",
+            "table": "compose_templates",
+            "columns": {"name": "name", "content": "content"},
+            "file_pattern": ["*.yaml", "*.yml"]
+        },
+        {
+            "source_dir": "script-libraries",
+            "db_file": "core.db",
+            "table": "script_libraries",
+            "columns": {"name": "name", "content": "script"},
+            "file_pattern": "*.sh"
+        }
+    ]
+}

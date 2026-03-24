@@ -1,0 +1,24 @@
+version: "3.8"
+services:
+  flare:
+    image: soulteary/flare:0.5.2
+    container_name: flare
+    restart: unless-stopped
+    networks:
+      - 1panel-network
+    environment:
+      - PUID=1000
+      - PGID=100
+      - TZ=Asia/Shanghai
+      - FLARE_DISABLE_LOGIN=true
+      - FLARE_USER=flare
+      - FLARE_PASS=123456
+      - FLARE_VISIBILITY=false
+    volumes:
+      - ./data/app:/app
+    ports:
+      - 3005:5005
+
+networks:
+  1panel-network:
+    external: true
